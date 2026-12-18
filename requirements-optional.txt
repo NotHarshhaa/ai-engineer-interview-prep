@@ -1,0 +1,6 @@
+# Only used by tests that compare the from-scratch code with a real framework.
+# Those tests are skipped when these packages are missing.
+-r requirements.txt
+faiss-cpu>=1.8
+scikit-learn>=1.4
+torch>=2.2
